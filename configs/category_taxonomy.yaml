@@ -1,0 +1,187 @@
+# CyberTriage AI - Fraud Category Taxonomy
+# Keywords are used for deterministic classification
+
+categories:
+  - id: DIGITAL_ARREST
+    name: Digital Arrest Scam
+    keywords:
+      - digital arrest
+      - cbi officer
+      - police officer
+      - customs officer
+      - ed officer
+      - enforcement directorate
+      - narcotics
+      - money laundering
+      - aadhaar linked
+      - video call arrest
+      - fake police
+      - impersonation
+      - arrest warrant
+      - court order
+      - legal action
+    risk_score: 90
+
+  - id: INVESTMENT_FRAUD
+    name: Investment/Trading Fraud
+    keywords:
+      - investment
+      - trading
+      - stock market
+      - forex
+      - crypto trading
+      - bitcoin
+      - guaranteed returns
+      - double money
+      - high returns
+      - trading app
+      - investment scheme
+      - ponzi
+      - mlm
+      - task earning
+    risk_score: 85
+
+  - id: UPI_FRAUD
+    name: UPI/Payment Fraud
+    keywords:
+      - upi
+      - phonepe
+      - google pay
+      - gpay
+      - paytm
+      - qr code
+      - payment link
+      - collect request
+      - wrong transfer
+      - refund scam
+      - cashback
+    risk_score: 70
+
+  - id: OTP_SCAM
+    name: OTP/Phishing Scam
+    keywords:
+      - otp
+      - one time password
+      - bank otp
+      - card details
+      - cvv
+      - pin number
+      - phishing
+      - fake website
+      - bank login
+      - kyc update
+      - account blocked
+    risk_score: 75
+
+  - id: LOAN_APP
+    name: Loan App Harassment
+    keywords:
+      - loan app
+      - instant loan
+      - personal loan
+      - harassment
+      - morphed photos
+      - contact list
+      - threatening
+      - high interest
+      - illegal recovery
+    risk_score: 80
+
+  - id: REMOTE_APP
+    name: Remote Access Scam
+    keywords:
+      - anydesk
+      - teamviewer
+      - remote access
+      - screen sharing
+      - download app
+      - install app
+      - tech support
+      - customer care
+      - helpline scam
+    risk_score: 85
+
+  - id: JOB_FRAUD
+    name: Job/Employment Fraud
+    keywords:
+      - job offer
+      - work from home
+      - part time job
+      - data entry
+      - typing job
+      - registration fee
+      - placement fee
+      - fake interview
+      - task job
+    risk_score: 65
+
+  - id: ROMANCE_SCAM
+    name: Romance/Matrimonial Scam
+    keywords:
+      - dating
+      - matrimonial
+      - relationship
+      - love
+      - marriage
+      - foreign national
+      - gift stuck
+      - customs duty
+      - parcel scam
+    risk_score: 70
+
+  - id: ECOMMERCE_FRAUD
+    name: E-commerce Fraud
+    keywords:
+      - online shopping
+      - fake product
+      - empty box
+      - wrong product
+      - no delivery
+      - olx
+      - facebook marketplace
+      - instagram seller
+      - cod fraud
+    risk_score: 55
+
+  - id: LOTTERY_SCAM
+    name: Lottery/Prize Scam
+    keywords:
+      - lottery
+      - prize
+      - winner
+      - lucky draw
+      - gift voucher
+      - processing fee
+      - tax payment
+      - claim prize
+    risk_score: 60
+
+  - id: SIM_SWAP
+    name: SIM Swap Fraud
+    keywords:
+      - sim swap
+      - sim blocked
+      - new sim
+      - port out
+      - mobile number
+      - otp not received
+      - network issue
+    risk_score: 85
+
+  - id: SEXTORTION
+    name: Sextortion/Blackmail
+    keywords:
+      - video call
+      - nude
+      - blackmail
+      - morphed
+      - viral
+      - social media
+      - threatening
+      - intimate
+    risk_score: 80
+
+  - id: OTHER
+    name: Other Cybercrime
+    keywords: []
+    risk_score: 40

@@ -1,0 +1,100 @@
+{
+  "routes": {
+    "DIGITAL_ARREST": {
+      "primary_assignee": "Cyber Crime Cell",
+      "secondary_assignee": "Bank Nodal Officer",
+      "jurisdiction": "State Cyber Cell",
+      "escalation_path": ["District SP", "State Cyber Head", "CBI Cyber"],
+      "notes": "High-priority impersonation case - coordinate with telecom for call records"
+    },
+    "INVESTMENT_FRAUD": {
+      "primary_assignee": "Economic Offences Wing",
+      "secondary_assignee": "Cyber Crime Cell",
+      "jurisdiction": "EOW / State Cyber",
+      "escalation_path": ["EOW Head", "SEBI (if securities)", "ED (if large scale)"],
+      "notes": "Check for Ponzi scheme patterns - may require multi-state coordination"
+    },
+    "UPI_FRAUD": {
+      "primary_assignee": "Bank Nodal Officer",
+      "secondary_assignee": "Cyber Crime Cell",
+      "jurisdiction": "Bank + Local Cyber",
+      "escalation_path": ["Bank Fraud Team", "NPCI", "RBI Ombudsman"],
+      "notes": "Fast-track through bank nodal for quick freeze"
+    },
+    "OTP_SCAM": {
+      "primary_assignee": "Cyber Crime Cell",
+      "secondary_assignee": "Bank Nodal Officer",
+      "jurisdiction": "State Cyber Cell",
+      "escalation_path": ["Bank Security", "CERT-In"],
+      "notes": "Check for phishing domain - coordinate with CERT-In for takedown"
+    },
+    "LOAN_APP": {
+      "primary_assignee": "Cyber Crime Cell",
+      "secondary_assignee": "RBI Ombudsman",
+      "jurisdiction": "State Cyber + RBI",
+      "escalation_path": ["RBI Digital Lending", "Google Play Store", "App Store"],
+      "notes": "Document harassment evidence - coordinate app store takedown"
+    },
+    "REMOTE_APP": {
+      "primary_assignee": "Cyber Crime Cell",
+      "secondary_assignee": "Bank Nodal Officer",
+      "jurisdiction": "State Cyber Cell",
+      "escalation_path": ["District SP", "State Cyber Head"],
+      "notes": "Sophisticated attack - check for malware installation"
+    },
+    "JOB_FRAUD": {
+      "primary_assignee": "Cyber Crime Cell",
+      "secondary_assignee": "Labour Department",
+      "jurisdiction": "Local Police + Cyber",
+      "escalation_path": ["District Cyber", "State Cyber"],
+      "notes": "Check job portal for fake listings - coordinate takedown"
+    },
+    "ROMANCE_SCAM": {
+      "primary_assignee": "Cyber Crime Cell",
+      "secondary_assignee": "Customs (if parcel involved)",
+      "jurisdiction": "State Cyber Cell",
+      "escalation_path": ["Interpol (if foreign national)", "CBI"],
+      "notes": "Often cross-border - preserve all communication evidence"
+    },
+    "ECOMMERCE_FRAUD": {
+      "primary_assignee": "Consumer Forum",
+      "secondary_assignee": "Cyber Crime Cell",
+      "jurisdiction": "Consumer Court + Local Police",
+      "escalation_path": ["E-commerce Platform", "Consumer Affairs Ministry"],
+      "notes": "Try platform grievance first - escalate if no response"
+    },
+    "LOTTERY_SCAM": {
+      "primary_assignee": "Cyber Crime Cell",
+      "secondary_assignee": "Local Police",
+      "jurisdiction": "State Cyber Cell",
+      "escalation_path": ["District Cyber", "State Cyber"],
+      "notes": "Common advance fee fraud - check for repeat offender patterns"
+    },
+    "SIM_SWAP": {
+      "primary_assignee": "Cyber Crime Cell",
+      "secondary_assignee": "Telecom Provider",
+      "jurisdiction": "State Cyber + DoT",
+      "escalation_path": ["Telecom Security", "DoT", "TRAI"],
+      "notes": "Urgent - coordinate with telecom to block fraudulent SIM"
+    },
+    "SEXTORTION": {
+      "primary_assignee": "Cyber Crime Cell",
+      "secondary_assignee": "Women Helpline (if applicable)",
+      "jurisdiction": "State Cyber Cell",
+      "escalation_path": ["District SP", "State Cyber Head"],
+      "notes": "Sensitive case - ensure victim privacy protection"
+    },
+    "OTHER": {
+      "primary_assignee": "Cyber Crime Cell",
+      "secondary_assignee": "Local Police",
+      "jurisdiction": "State Cyber Cell",
+      "escalation_path": ["District Cyber", "State Cyber"],
+      "notes": "General cybercrime - assess and reclassify if needed"
+    }
+  },
+  "amount_thresholds": {
+    "bank_nodal_priority": 100000,
+    "cyber_cell_mandatory": 1000000,
+    "eow_referral": 5000000
+  }
+}

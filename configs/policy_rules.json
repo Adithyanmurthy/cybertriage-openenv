@@ -1,0 +1,84 @@
+{
+  "policies": [
+    {
+      "id": "POL001",
+      "name": "Critical Digital Arrest Dual Routing",
+      "condition": {
+        "severity": "CRITICAL",
+        "category": "DIGITAL_ARREST"
+      },
+      "action": "dual_routing",
+      "description": "Route to both Cyber Cell and Bank Nodal Officer simultaneously",
+      "priority": 1
+    },
+    {
+      "id": "POL002",
+      "name": "High Amount Bank Freeze",
+      "condition": {
+        "amount_gte": 100000
+      },
+      "action": "bank_freeze_recommendation",
+      "description": "Recommend immediate bank account freeze request",
+      "priority": 2
+    },
+    {
+      "id": "POL003",
+      "name": "Vulnerable Victim Escalation",
+      "condition": {
+        "victim_flag_present": true
+      },
+      "action": "victim_escalation",
+      "description": "Auto-escalate severity by one level for vulnerable victims",
+      "priority": 3
+    },
+    {
+      "id": "POL004",
+      "name": "Evidence Cold Warning",
+      "condition": {
+        "time_since_hours_gte": 72
+      },
+      "action": "evidence_cold_warning",
+      "description": "Attach warning that evidence may be degraded or deleted",
+      "priority": 4
+    },
+    {
+      "id": "POL005",
+      "name": "Golden Hour Alert",
+      "condition": {
+        "golden_hour": true
+      },
+      "action": "golden_hour_alert",
+      "description": "Trigger golden hour protocol with accelerated processing",
+      "priority": 1
+    },
+    {
+      "id": "POL006",
+      "name": "Large Amount EOW Referral",
+      "condition": {
+        "amount_gte": 5000000
+      },
+      "action": "eow_referral",
+      "description": "Refer to Economic Offences Wing for amounts >= 50 Lakh",
+      "priority": 2
+    },
+    {
+      "id": "POL007",
+      "name": "Remote Access Malware Check",
+      "condition": {
+        "category": "REMOTE_APP"
+      },
+      "action": "malware_check_advisory",
+      "description": "Advise victim to scan device for malware before further use",
+      "priority": 3
+    }
+  ],
+  "action_messages": {
+    "dual_routing": "Case routed to both Cyber Cell and Bank Nodal Officer for parallel action",
+    "bank_freeze_recommendation": "URGENT: Initiate bank account freeze request immediately",
+    "victim_escalation": "Severity escalated due to vulnerable victim status",
+    "evidence_cold_warning": "WARNING: Evidence may be degraded - recovery probability reduced",
+    "golden_hour_alert": "GOLDEN HOUR ACTIVE: Prioritize for immediate action",
+    "eow_referral": "Large amount case - referred to Economic Offences Wing",
+    "malware_check_advisory": "ADVISORY: Victim should scan device for malware before continued use"
+  }
+}
