@@ -33,6 +33,27 @@ app = create_app(
 )
 
 
+@app.get("/", include_in_schema=False)
+def root():
+    return {
+        "name": "CyberTriage AI",
+        "description": "OpenEnv RL environment for cyber fraud complaint triage",
+        "version": "1.0.0",
+        "team": "Framework Flux (Adithya N Murthy & Elwin Gonsalves)",
+        "tasks": ["classify (easy)", "triage (medium)", "full_pipeline (hard)"],
+        "dataset": "60 complaints based on real Indian cybercrime patterns",
+        "endpoints": {
+            "health": "/health",
+            "metadata": "/metadata",
+            "schema": "/schema",
+            "reset": "/reset (POST)",
+            "step": "/step (POST)",
+            "state": "/state (GET)",
+            "docs": "/docs",
+        },
+    }
+
+
 def main():
     import uvicorn
 
