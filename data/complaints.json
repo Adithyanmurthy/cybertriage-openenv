@@ -4,224 +4,419 @@
     "text": "I received a call from someone claiming to be a CBI officer. They said my Aadhaar is linked to money laundering and I will be arrested immediately. They made me do a video call and showed a fake arrest warrant. Under pressure, I transferred Rs 5,00,000 via NEFT to avoid arrest. This happened just 4 hours ago. I am a senior citizen, 68 years old.",
     "amount_inr": 500000,
     "time_since_hours": 4,
-    "victim_context": "senior citizen, 68 years old, life savings lost",
-    "ground_truth": {
-      "category_id": "DIGITAL_ARREST",
-      "severity_band": "CRITICAL",
-      "urgency_score": 96,
-      "primary_assignee": "Cyber Crime Cell",
-      "golden_hour": true,
-      "policies": ["POL001", "POL002", "POL005"]
-    }
+    "victim_context": "senior citizen, 68 years old, life savings lost"
   },
   {
     "id": "C002",
     "text": "Someone sent me a QR code on WhatsApp saying I won a lottery prize of Rs 10 lakhs. When I scanned the QR code to receive the money, Rs 85,000 was debited from my account instead. I have the screenshot of the UPI transaction. The UPI ID was fraud@ybl. This happened yesterday evening, about 18 hours ago.",
     "amount_inr": 85000,
     "time_since_hours": 18,
-    "victim_context": "have screenshot evidence",
-    "ground_truth": {
-      "category_id": "UPI_FRAUD",
-      "severity_band": "HIGH",
-      "urgency_score": 62,
-      "primary_assignee": "Bank Nodal Officer",
-      "golden_hour": true,
-      "policies": ["POL005"]
-    }
+    "victim_context": "have screenshot evidence"
   },
   {
     "id": "C003",
     "text": "I was cheated on an e-commerce website. I paid Rs 12,000 for a smartphone but received an empty box. The seller is not responding to my messages. I found the seller on Instagram and paid via Google Pay. This happened 5 days ago.",
     "amount_inr": 12000,
     "time_since_hours": 120,
-    "victim_context": "",
-    "ground_truth": {
-      "category_id": "ECOMMERCE_FRAUD",
-      "severity_band": "LOW",
-      "urgency_score": 23,
-      "primary_assignee": "Consumer Forum",
-      "golden_hour": false,
-      "policies": ["POL004"]
-    }
+    "victim_context": ""
   },
   {
     "id": "C004",
     "text": "I got a call from someone saying they are from my bank. They asked me to share my OTP for KYC update. I shared the OTP and Rs 2,50,000 was debited from my account. The caller knew my name and last 4 digits of my card. This happened 6 hours ago. I am a farmer from a village.",
     "amount_inr": 250000,
     "time_since_hours": 6,
-    "victim_context": "farmer, daily wage worker",
-    "ground_truth": {
-      "category_id": "OTP_SCAM",
-      "severity_band": "CRITICAL",
-      "urgency_score": 86,
-      "primary_assignee": "Cyber Crime Cell",
-      "golden_hour": true,
-      "policies": ["POL002", "POL003", "POL005"]
-    }
+    "victim_context": "farmer, daily wage worker"
   },
   {
     "id": "C005",
     "text": "I invested Rs 8,00,000 in a trading app called CryptoGains. They promised guaranteed returns of 30% per month. For the first two months I received returns, then the app stopped working and my money is gone. The website is also down now. This happened 3 days ago.",
     "amount_inr": 800000,
     "time_since_hours": 72,
-    "victim_context": "",
-    "ground_truth": {
-      "category_id": "INVESTMENT_FRAUD",
-      "severity_band": "MEDIUM",
-      "urgency_score": 55,
-      "primary_assignee": "Economic Offences Wing",
-      "golden_hour": false,
-      "policies": ["POL002", "POL004"]
-    }
+    "victim_context": ""
   },
   {
     "id": "C006",
     "text": "A person called me saying my computer has a virus and I need to install AnyDesk for them to fix it. After I installed AnyDesk and gave them access, they transferred Rs 3,50,000 from my bank account. I am a disabled person and could not understand what was happening. This happened 2 hours ago.",
     "amount_inr": 350000,
     "time_since_hours": 2,
-    "victim_context": "disabled, handicapped",
-    "ground_truth": {
-      "category_id": "REMOTE_APP",
-      "severity_band": "CRITICAL",
-      "urgency_score": 92,
-      "primary_assignee": "Cyber Crime Cell",
-      "golden_hour": true,
-      "policies": ["POL002", "POL003", "POL005", "POL007"]
-    }
+    "victim_context": "disabled, handicapped"
   },
   {
     "id": "C007",
     "text": "I applied for a work from home data entry job online. They asked me to pay Rs 5,000 as registration fee. After paying, they asked for more money for training material. Total I paid Rs 25,000 but never got any job. This happened 2 weeks ago.",
     "amount_inr": 25000,
     "time_since_hours": 336,
-    "victim_context": "student, unemployed",
-    "ground_truth": {
-      "category_id": "JOB_FRAUD",
-      "severity_band": "LOW",
-      "urgency_score": 30,
-      "primary_assignee": "Cyber Crime Cell",
-      "golden_hour": false,
-      "policies": ["POL003", "POL004"]
-    }
+    "victim_context": "student, unemployed"
   },
   {
     "id": "C008",
     "text": "I downloaded a loan app called QuickCash. They gave me Rs 10,000 loan but are now demanding Rs 50,000 back with threats. They have morphed my photos and are sending them to my contact list. They are calling my family members and harassing them. This started 1 day ago.",
     "amount_inr": 10000,
     "time_since_hours": 24,
-    "victim_context": "",
-    "ground_truth": {
-      "category_id": "LOAN_APP",
-      "severity_band": "MEDIUM",
-      "urgency_score": 55,
-      "primary_assignee": "Cyber Crime Cell",
-      "golden_hour": true,
-      "policies": ["POL005"]
-    }
+    "victim_context": ""
   },
   {
     "id": "C009",
     "text": "I met someone on a matrimonial site who said they are an NRI living in London. After 3 months of chatting, they said they are sending me a gift parcel worth Rs 5 lakhs. Then someone called saying the parcel is stuck at customs and I need to pay Rs 1,50,000 as customs duty. I paid but never received any parcel. This happened 10 days ago.",
     "amount_inr": 150000,
     "time_since_hours": 240,
-    "victim_context": "widow, single mother",
-    "ground_truth": {
-      "category_id": "ROMANCE_SCAM",
-      "severity_band": "LOW",
-      "urgency_score": 35,
-      "primary_assignee": "Cyber Crime Cell",
-      "golden_hour": false,
-      "policies": ["POL002", "POL003", "POL004"]
-    }
+    "victim_context": "widow, single mother"
   },
   {
     "id": "C010",
     "text": "My SIM card suddenly stopped working. When I went to the telecom store, they said someone had done a SIM swap. By the time I found out, Rs 4,00,000 was transferred from my bank account using OTPs sent to the new SIM. This happened 8 hours ago.",
     "amount_inr": 400000,
     "time_since_hours": 8,
-    "victim_context": "",
-    "ground_truth": {
-      "category_id": "SIM_SWAP",
-      "severity_band": "HIGH",
-      "urgency_score": 76,
-      "primary_assignee": "Cyber Crime Cell",
-      "golden_hour": true,
-      "policies": ["POL002", "POL005"]
-    }
+    "victim_context": ""
   },
   {
     "id": "C011",
     "text": "Someone called claiming to be from the enforcement directorate. They said there is a court order against me for money laundering. They kept me on a video call for 6 hours and made me transfer Rs 15,00,000 to different accounts. I am a pensioner, 72 years old. This happened just 1 hour ago.",
     "amount_inr": 1500000,
     "time_since_hours": 1,
-    "victim_context": "senior citizen, pensioner, 72 years old, life savings",
-    "ground_truth": {
-      "category_id": "DIGITAL_ARREST",
-      "severity_band": "CRITICAL",
-      "urgency_score": 99,
-      "primary_assignee": "Cyber Crime Cell",
-      "golden_hour": true,
-      "policies": ["POL001", "POL002", "POL003", "POL005"]
-    }
+    "victim_context": "senior citizen, pensioner, 72 years old, life savings"
   },
   {
     "id": "C012",
     "text": "I received a WhatsApp message saying I won a lucky draw prize of Rs 25 lakhs. They asked me to pay Rs 30,000 as processing fee and tax payment to claim the prize. I paid via UPI but never received any prize money. This happened 4 days ago.",
     "amount_inr": 30000,
     "time_since_hours": 96,
-    "victim_context": "",
-    "ground_truth": {
-      "category_id": "LOTTERY_SCAM",
-      "severity_band": "LOW",
-      "urgency_score": 25,
-      "primary_assignee": "Cyber Crime Cell",
-      "golden_hour": false,
-      "policies": ["POL004"]
-    }
+    "victim_context": ""
   },
   {
     "id": "C013",
     "text": "I got a random video call on WhatsApp. When I answered, they recorded my face and then morphed it into intimate images. Now they are threatening to make the images viral on social media unless I pay Rs 2,00,000. I am very scared. This happened 12 hours ago.",
     "amount_inr": 200000,
     "time_since_hours": 12,
-    "victim_context": "student, minor",
-    "ground_truth": {
-      "category_id": "SEXTORTION",
-      "severity_band": "HIGH",
-      "urgency_score": 74,
-      "primary_assignee": "Cyber Crime Cell",
-      "golden_hour": true,
-      "policies": ["POL002", "POL003", "POL005"]
-    }
+    "victim_context": "student, minor"
   },
   {
     "id": "C014",
     "text": "Someone called me from a number showing as customer care of my bank. They said my account will be blocked if I don't update KYC. They sent me a phishing link that looked exactly like my bank's website. I entered my card details, CVV and PIN number. Rs 1,80,000 was debited. This happened 3 hours ago. I am an elderly person, 75 years old.",
     "amount_inr": 180000,
     "time_since_hours": 3,
-    "victim_context": "elderly, old age, 75 years old",
-    "ground_truth": {
-      "category_id": "OTP_SCAM",
-      "severity_band": "CRITICAL",
-      "urgency_score": 90,
-      "primary_assignee": "Cyber Crime Cell",
-      "golden_hour": true,
-      "policies": ["POL002", "POL003", "POL005"]
-    }
+    "victim_context": "elderly, old age, 75 years old"
   },
   {
     "id": "C015",
     "text": "I invested in a forex trading platform recommended by a friend. They showed me fake profits on the app. When I tried to withdraw Rs 60,00,000, they asked me to pay Rs 5,00,000 as tax first. I paid but still cannot withdraw. This happened 2 days ago.",
     "amount_inr": 6500000,
     "time_since_hours": 48,
-    "victim_context": "",
-    "ground_truth": {
-      "category_id": "INVESTMENT_FRAUD",
-      "severity_band": "HIGH",
-      "urgency_score": 73,
-      "primary_assignee": "Economic Offences Wing",
-      "golden_hour": true,
-      "policies": ["POL002", "POL005", "POL006"]
-    }
+    "victim_context": ""
+  },
+  {
+    "id": "C016",
+    "text": "A person called on Skype claiming to be from Mumbai Cyber Police. He said a parcel with drugs was intercepted at Mumbai airport with my name on it. He showed me a fake FIR number and said I need to transfer money to a Supreme Court escrow account for verification. I transferred Rs 12,00,000 in three installments over 8 hours. I am a retired professor, 65 years old. This happened 3 hours ago.",
+    "amount_inr": 1200000,
+    "time_since_hours": 3,
+    "victim_context": "senior citizen, retired professor, 65 years old, life savings"
+  },
+  {
+    "id": "C017",
+    "text": "I received a call from someone claiming to be from TRAI saying my mobile number will be disconnected in 2 hours due to illegal activities. They transferred the call to a fake CBI officer who said I am involved in a hawala racket. Under fear of arrest, I transferred Rs 3,20,000 via RTGS. This happened 10 hours ago.",
+    "amount_inr": 320000,
+    "time_since_hours": 10,
+    "victim_context": ""
+  },
+  {
+    "id": "C018",
+    "text": "A WhatsApp video call came from someone in police uniform. They said my son studying abroad is detained for drug possession and I must pay bail immediately. I panicked and transferred Rs 7,50,000. Later I called my son and he was fine. This happened 5 hours ago. I am a 70 year old widow.",
+    "amount_inr": 750000,
+    "time_since_hours": 5,
+    "victim_context": "senior citizen, widow, 70 years old"
+  },
+  {
+    "id": "C019",
+    "text": "I was added to a Telegram group for stock market tips. They showed screenshots of huge profits. I invested Rs 2,50,000 through their app. Initially I got small returns. Then they asked me to invest Rs 15,00,000 more for a special IPO allocation. After investing, the app shows profit but I cannot withdraw. Total loss Rs 17,50,000. This happened over 2 weeks, last transaction 6 hours ago.",
+    "amount_inr": 1750000,
+    "time_since_hours": 6,
+    "victim_context": ""
+  },
+  {
+    "id": "C020",
+    "text": "Someone on Instagram messaged me about earning money by doing simple tasks like liking YouTube videos and rating hotels on Google Maps. First few tasks paid Rs 500 each. Then they asked me to invest Rs 5,000 for premium tasks. I kept investing more and more. Total I lost Rs 4,80,000 in this task-based earning scam. This happened over 1 week.",
+    "amount_inr": 480000,
+    "time_since_hours": 168,
+    "victim_context": "student, college student"
+  },
+  {
+    "id": "C021",
+    "text": "A woman I met on a dating app introduced me to a cryptocurrency trading platform. She showed me her profits and guided me to invest. I put in Rs 25,00,000 over 3 months. The platform showed 300% returns but when I tried to withdraw, they demanded 20% tax payment first. The woman has now blocked me. Last contact was 2 days ago.",
+    "amount_inr": 2500000,
+    "time_since_hours": 48,
+    "victim_context": ""
+  },
+  {
+    "id": "C022",
+    "text": "I listed my old sofa on OLX for Rs 8,000. A buyer said he is from the Army and will pay via UPI. He sent me a collect request instead of payment. I accepted it thinking money will come, but Rs 45,000 was debited from my account. He did this 3 times before I realized. Total loss Rs 1,35,000. This happened 14 hours ago.",
+    "amount_inr": 135000,
+    "time_since_hours": 14,
+    "victim_context": ""
+  },
+  {
+    "id": "C023",
+    "text": "I received a call saying I have a pending cashback of Rs 2,000 from PhonePe. They sent me a UPI payment link. When I clicked and entered my PIN, Rs 95,000 was debited. The caller had my name and PhonePe transaction history. This happened 1 hour ago. I am a daily wage laborer.",
+    "amount_inr": 95000,
+    "time_since_hours": 1,
+    "victim_context": "daily wage worker, farmer"
+  },
+  {
+    "id": "C024",
+    "text": "I received an SMS saying my electricity bill is overdue and my connection will be cut today. The SMS had a link to pay. I clicked the link and entered my debit card details and OTP. Rs 1,20,000 was debited in multiple transactions within minutes. This happened 4 hours ago. I am a senior citizen living alone.",
+    "amount_inr": 120000,
+    "time_since_hours": 4,
+    "victim_context": "senior citizen, living alone, elderly"
+  },
+  {
+    "id": "C025",
+    "text": "Someone called pretending to be from SBI credit card department. They said my card has been compromised and they need to verify my identity. They asked for my card number, expiry date, CVV and the OTP that came on my phone. Within seconds Rs 2,00,000 was charged on my card. This happened 30 minutes ago.",
+    "amount_inr": 200000,
+    "time_since_hours": 0.5,
+    "victim_context": ""
+  },
+  {
+    "id": "C026",
+    "text": "I downloaded 5 different loan apps - RupeeClick, CashBean, LoanPe, InstaMoney, QuickRupee. They gave me small loans of Rs 5,000-10,000 each. Now they are demanding Rs 3,00,000 total with 1000% interest. They have accessed my phone contacts and gallery. They are sending morphed nude photos of me to my family, friends and office colleagues. They call 50 times a day. I am suicidal. This started 3 days ago.",
+    "amount_inr": 40000,
+    "time_since_hours": 72,
+    "victim_context": "student, suicidal, mental health crisis"
+  },
+  {
+    "id": "C027",
+    "text": "A Chinese loan app called EasyLoan gave me Rs 15,000. They are now demanding Rs 75,000. They have my Aadhaar and PAN details. They created a fake police complaint against me and are threatening to send it to my employer. They have already called my HR department. This has been going on for 1 week.",
+    "amount_inr": 15000,
+    "time_since_hours": 168,
+    "victim_context": ""
+  },
+  {
+    "id": "C028",
+    "text": "I searched for HDFC Bank customer care number on Google. The first result was a fake number. When I called, they said there is a problem with my account and asked me to install QuickSupport app. After I gave them access, they transferred Rs 6,80,000 from my savings and fixed deposit accounts. This happened 3 hours ago. I am a retired army officer, 62 years old.",
+    "amount_inr": 680000,
+    "time_since_hours": 3,
+    "victim_context": "senior citizen, retired, 62 years old"
+  },
+  {
+    "id": "C029",
+    "text": "I got a pop-up on my laptop saying my computer is infected with a virus and to call Microsoft support immediately. I called the number and they asked me to install TeamViewer. They showed me fake virus scan results and charged Rs 45,000 for cleaning. They also installed a keylogger and later stole Rs 2,30,000 from my bank. Total loss Rs 2,75,000. This happened yesterday.",
+    "amount_inr": 275000,
+    "time_since_hours": 24,
+    "victim_context": ""
+  },
+  {
+    "id": "C030",
+    "text": "I received an offer letter from a company claiming to be TCS. The email looked genuine with TCS logo. They asked me to pay Rs 50,000 as security deposit for a laptop that will be provided. After paying, they asked for Rs 30,000 more for background verification. Total I paid Rs 80,000. When I contacted real TCS, they said it is fake. I am a fresh graduate desperately looking for a job.",
+    "amount_inr": 80000,
+    "time_since_hours": 48,
+    "victim_context": "student, fresh graduate, unemployed"
+  },
+  {
+    "id": "C031",
+    "text": "I was offered a part-time job reviewing products on Amazon. They said I need to buy products first and they will reimburse plus commission. First few small orders were reimbursed. Then they asked me to buy expensive items worth Rs 2,50,000. After buying, they stopped responding. This happened over 5 days.",
+    "amount_inr": 250000,
+    "time_since_hours": 120,
+    "victim_context": ""
+  },
+  {
+    "id": "C032",
+    "text": "I have been talking to a US Army doctor on Facebook for 6 months. He said he wants to marry me and is sending gold bars worth Rs 50 lakhs. A courier company called saying the parcel is held at Delhi customs and I need to pay Rs 4,50,000 for clearance, anti-terrorism certificate, and RBI approval. I paid in installments. No parcel received. Last payment was 2 days ago.",
+    "amount_inr": 450000,
+    "time_since_hours": 48,
+    "victim_context": "widow, single mother"
+  },
+  {
+    "id": "C033",
+    "text": "I met a woman on Bumble who said she is a successful crypto trader in Singapore. Over 2 months she convinced me to invest in her trading platform. I transferred Rs 8,00,000. She showed me fake profits of Rs 25,00,000. When I tried to withdraw, the platform asked for 30% tax. She has now disappeared. This happened 1 week ago.",
+    "amount_inr": 800000,
+    "time_since_hours": 168,
+    "victim_context": ""
+  },
+  {
+    "id": "C034",
+    "text": "I ordered a gold chain worth Rs 35,000 from a website that looked like Amazon but the URL was slightly different. I paid via debit card. I received a cheap imitation worth Rs 500. The website has now been taken down. I have the order confirmation email and payment receipt. This happened 3 days ago.",
+    "amount_inr": 35000,
+    "time_since_hours": 72,
+    "victim_context": ""
+  },
+  {
+    "id": "C035",
+    "text": "I booked a holiday package to Goa for Rs 65,000 through a travel agency I found on Google. They had a professional website and WhatsApp business account. After payment, they sent fake hotel and flight confirmations. When I reached the airport, there was no booking. The agency number is now switched off. This happened 1 day ago. I am a farmer who saved for this family trip.",
+    "amount_inr": 65000,
+    "time_since_hours": 24,
+    "victim_context": "farmer, family trip savings"
+  },
+  {
+    "id": "C036",
+    "text": "I got an email from UK National Lottery saying I won 500,000 pounds. They asked me to pay Rs 1,50,000 as international transfer fee and tax. I paid via wire transfer. Then they asked for Rs 75,000 more for anti-money laundering certificate. I paid that too. Total loss Rs 2,25,000. This happened over 2 weeks.",
+    "amount_inr": 225000,
+    "time_since_hours": 336,
+    "victim_context": ""
+  },
+  {
+    "id": "C037",
+    "text": "I received a WhatsApp message with a link saying Flipkart is giving away free iPhones for their anniversary. I clicked the link and filled a form with my details. Then they said I won but need to pay Rs 8,000 shipping. After paying, they asked for Rs 15,000 customs duty. Total I paid Rs 23,000. No iPhone received. This happened 5 days ago.",
+    "amount_inr": 23000,
+    "time_since_hours": 120,
+    "victim_context": "student"
+  },
+  {
+    "id": "C038",
+    "text": "I received multiple missed calls at 2 AM. By morning my phone had no network. I went to Airtel store and found someone had ported my number using a fake ID. They used OTPs to transfer Rs 8,50,000 from my bank accounts and Rs 3,00,000 from my credit card. Total loss Rs 11,50,000. I discovered this 2 hours ago.",
+    "amount_inr": 1150000,
+    "time_since_hours": 2,
+    "victim_context": ""
+  },
+  {
+    "id": "C039",
+    "text": "My Jio SIM stopped working suddenly. Within 30 minutes, I received emails about password changes on my Gmail, bank apps, and UPI apps. By the time I got a new SIM from Jio, Rs 2,80,000 was already transferred. The fraudster had done a SIM swap using my Aadhaar details. This happened 5 hours ago. I am a college student.",
+    "amount_inr": 280000,
+    "time_since_hours": 5,
+    "victim_context": "student, college student"
+  },
+  {
+    "id": "C040",
+    "text": "I accepted a Facebook friend request from an attractive woman. She initiated a video call and started undressing. She recorded my reactions and is now demanding Rs 5,00,000 or she will upload the video on YouTube and send it to my Facebook friends. She has already sent it to 2 of my friends as proof. This happened 6 hours ago. I am a married man and very scared about my family.",
+    "amount_inr": 500000,
+    "time_since_hours": 6,
+    "victim_context": ""
+  },
+  {
+    "id": "C041",
+    "text": "Someone created a fake Instagram profile using my photos and is posting morphed intimate images. They are messaging my followers and family members with these images. They are demanding Rs 1,00,000 to delete the profile. I am a 16 year old school student and I am terrified. This started 8 hours ago.",
+    "amount_inr": 100000,
+    "time_since_hours": 8,
+    "victim_context": "minor, 16 years old, student, child"
+  },
+  {
+    "id": "C042",
+    "text": "I got a call from someone saying they are from the cyber crime department. They said my bank account is being used for illegal transactions and they need to verify my identity. They asked me to share my Aadhaar number and bank OTP for verification. After sharing, Rs 3,50,000 was debited. They also threatened to arrest me if I tell anyone. This happened 2 hours ago. I am a widow, 58 years old.",
+    "amount_inr": 350000,
+    "time_since_hours": 2,
+    "victim_context": "widow, 58 years old"
+  },
+  {
+    "id": "C043",
+    "text": "I was offered a work-from-home opportunity to invest in stocks on behalf of a company. They said I would earn commission on profits. I invested Rs 3,00,000 of my own money as they instructed. The stocks they recommended crashed and they are now saying I owe them Rs 5,00,000 for losses. The company website is fake. This happened over 1 week.",
+    "amount_inr": 300000,
+    "time_since_hours": 168,
+    "victim_context": "unemployed"
+  },
+  {
+    "id": "C044",
+    "text": "I met a woman on Hinge dating app. After 2 months of daily chatting, she introduced me to a cryptocurrency exchange. She guided me step by step to invest. I put in Rs 12,00,000 over 6 weeks. The platform shows Rs 45,00,000 profit but I cannot withdraw without paying 25% tax upfront. She says she will pay half the tax for me. Last message was 1 day ago.",
+    "amount_inr": 1200000,
+    "time_since_hours": 24,
+    "victim_context": ""
+  },
+  {
+    "id": "C045",
+    "text": "I took a loan of Rs 8,000 from an app called RupeeFast. They accessed my gallery and found personal photos. Now they have morphed my photos into nude images and are threatening to send them to all my contacts unless I pay Rs 2,00,000. They have already sent morphed images to 5 of my contacts. I am a college girl and I am devastated. This started 12 hours ago.",
+    "amount_inr": 8000,
+    "time_since_hours": 12,
+    "victim_context": "student, college girl, female"
+  },
+  {
+    "id": "C046",
+    "text": "I ordered a second-hand iPhone from a seller on Facebook Marketplace. He asked me to pay Rs 28,000 via Google Pay. After payment, he sent a fake tracking number. When I confronted him, he sent a QR code saying it is for refund. When I scanned it, another Rs 28,000 was debited. Total loss Rs 56,000. This happened 20 hours ago.",
+    "amount_inr": 56000,
+    "time_since_hours": 20,
+    "victim_context": ""
+  },
+  {
+    "id": "C047",
+    "text": "I called what I thought was Paytm customer care to resolve a failed transaction. They asked me to install AnyDesk and also share my screen. While I was watching, they opened my Paytm and banking apps. They asked me to enter my PIN saying it is for verification. They transferred Rs 1,90,000 from my bank account. This happened 45 minutes ago. I am an elderly person.",
+    "amount_inr": 190000,
+    "time_since_hours": 0.75,
+    "victim_context": "elderly, senior citizen"
+  },
+  {
+    "id": "C048",
+    "text": "I invested Rs 50,00,000 in a real estate scheme that promised 3x returns in 2 years. The company had an office in Bangalore and proper documentation. After 2 years, the office is shut and the directors have absconded. I have the investment agreement and receipts. This happened 3 months ago but I only realized it is a fraud now.",
+    "amount_inr": 5000000,
+    "time_since_hours": 2160,
+    "victim_context": "life savings invested"
+  },
+  {
+    "id": "C049",
+    "text": "My 14 year old daughter received threatening messages on Instagram from an unknown account. They have her school photos and are demanding Rs 5,000 or they will create fake profiles with her photos. She is crying and refusing to go to school. This started 2 hours ago.",
+    "amount_inr": 5000,
+    "time_since_hours": 2,
+    "victim_context": "minor, 14 years old, child, student"
+  },
+  {
+    "id": "C050",
+    "text": "First my SIM stopped working. Then I got a call on my landline from someone claiming to be from RBI saying my accounts are frozen due to suspicious transactions linked to terrorism. They made me install AnyDesk on my laptop and transfer Rs 20,00,000 to a safe RBI account. They also made me invest Rs 5,00,000 in a government bond through their portal. Total loss Rs 25,00,000. This happened over 2 days, last transfer 3 hours ago. I am a 73 year old retired judge.",
+    "amount_inr": 2500000,
+    "time_since_hours": 3,
+    "victim_context": "senior citizen, retired judge, 73 years old, life savings"
+  },
+  {
+    "id": "C051",
+    "text": "Someone hacked my Instagram account and is messaging my followers asking for money. They have already collected Rs 3,000 from two of my friends pretending to be me. I cannot access my account. This happened 1 hour ago. I am a school student, 15 years old.",
+    "amount_inr": 3000,
+    "time_since_hours": 1,
+    "victim_context": "minor, 15 years old, student, child"
+  },
+  {
+    "id": "C052",
+    "text": "Our company received an email from what appeared to be our CEO asking the finance team to urgently transfer Rs 1,20,00,000 to a vendor for a confidential acquisition. The email address was spoofed. The money was transferred to a fraudulent account. We discovered the fraud when the real CEO denied sending the email. This happened 6 hours ago.",
+    "amount_inr": 12000000,
+    "time_since_hours": 6,
+    "victim_context": ""
+  },
+  {
+    "id": "C053",
+    "text": "I was contacted on Telegram by someone offering a crypto airdrop. They asked me to connect my MetaMask wallet to their website. After connecting, all my crypto tokens worth Rs 4,50,000 were drained from my wallet within seconds. The website looked like a legitimate DeFi platform. This happened 3 hours ago.",
+    "amount_inr": 450000,
+    "time_since_hours": 3,
+    "victim_context": ""
+  },
+  {
+    "id": "C054",
+    "text": "I discovered that someone has taken 3 personal loans totaling Rs 6,00,000 using my Aadhaar and PAN card details. I never applied for any loan. The EMIs are being demanded from me. I found out when CIBIL score dropped and collection agents started calling. I suspect my Aadhaar was leaked from a photocopy shop. This happened over the last month.",
+    "amount_inr": 600000,
+    "time_since_hours": 720,
+    "victim_context": "farmer, rural area"
+  },
+  {
+    "id": "C055",
+    "text": "I ordered medicines worth Rs 15,000 from a WhatsApp pharmacy that was recommended in a local Facebook group. They had a WhatsApp Business account with a verified tick. After payment via UPI, they sent fake tracking details. The medicines never arrived and the number is now blocked. I am a diabetic patient and needed the medicines urgently. This happened 2 days ago.",
+    "amount_inr": 15000,
+    "time_since_hours": 48,
+    "victim_context": "disabled, diabetic patient"
+  },
+  {
+    "id": "C056",
+    "text": "I downloaded a banking app from Google Play Store that looked exactly like my bank's official app. I entered my login credentials and the app crashed. Within minutes, Rs 3,40,000 was transferred from my account. The fake app had 4.5 star rating and thousands of reviews. This happened 4 hours ago.",
+    "amount_inr": 340000,
+    "time_since_hours": 4,
+    "victim_context": ""
+  },
+  {
+    "id": "C057",
+    "text": "I received an SMS saying a courier package could not be delivered and I need to update my address by clicking a link. The link took me to a page asking for my debit card details for re-delivery charges of Rs 25. After entering details, Rs 78,000 was debited in multiple transactions. This happened 5 hours ago. I am a senior citizen.",
+    "amount_inr": 78000,
+    "time_since_hours": 5,
+    "victim_context": "senior citizen, elderly"
+  },
+  {
+    "id": "C058",
+    "text": "I received a WhatsApp message saying my electricity bill is overdue and my connection will be disconnected within 2 hours. The message had a link to pay. I clicked and paid Rs 2,500 through the link. Then I noticed Rs 1,50,000 was also debited from my account. The link was a phishing page that captured my banking details. This happened 30 minutes ago.",
+    "amount_inr": 150000,
+    "time_since_hours": 0.5,
+    "victim_context": ""
+  },
+  {
+    "id": "C059",
+    "text": "After the recent earthquake, I donated Rs 50,000 to what I thought was the PM Relief Fund through a link shared on social media. The website looked official with government logos. Later I found out the website was fake and my money went to a private account. I also entered my PAN card details on the site. This happened 3 days ago.",
+    "amount_inr": 50000,
+    "time_since_hours": 72,
+    "victim_context": ""
+  },
+  {
+    "id": "C060",
+    "text": "I received a call from my bank saying there is a suspicious transaction of Rs 50,000 on my credit card. They said to press 1 to block the card. After pressing 1, I was connected to a fake fraud department. They asked me to install a screen sharing app for security audit. Through the app, they made 15 transactions totaling Rs 8,50,000 from my savings account, credit card, and even applied for a personal loan of Rs 3,00,000 in my name. Total loss Rs 11,50,000. This happened 1 hour ago. I am a retired teacher, 67 years old.",
+    "amount_inr": 1150000,
+    "time_since_hours": 1,
+    "victim_context": "senior citizen, retired teacher, 67 years old, life savings"
   }
 ]

@@ -25,7 +25,7 @@ import random
 import uuid
 from typing import Any, Dict, List, Optional
 
-from openenv.core import Action, Environment, Observation, State, create_app
+from openenv.core import Action, Environment, Observation, State
 
 # ---------------------------------------------------------------------------
 # Pydantic models
@@ -237,6 +237,8 @@ def _reward_full_pipeline(action: CyberTriageAction, gt: dict) -> float:
         gt_risk = next((c["risk_score"] for c in TAXONOMY["categories"] if c["id"] == gt["category_id"]), 0)
         if abs(agent_risk - gt_risk) <= 10:
             r += 0.15
+        elif abs(agent_risk - gt_risk) <= 20:
+            r += 0.08
     # Severity band: 0.2
     if action.severity_band == gt["severity_band"]:
         r += 0.2
@@ -244,13 +246,21 @@ def _reward_full_pipeline(action: CyberTriageAction, gt: dict) -> float:
         diff = abs(ALL_SEVERITY_BANDS.index(action.severity_band) - ALL_SEVERITY_BANDS.index(gt["severity_band"]))
         if diff == 1:
             r += 0.1
+        elif diff == 2:
+            r += 0.04
     # Urgency score: 0.15
     if 0 <= action.urgency_score <= 100:
         score_diff = abs(action.urgency_score - gt["urgency_score"])
         r += max(0, 0.15 * (1 - score_diff / 50))
-    # Routing: 0.2
+    # Routing: 0.2 (with partial credit for secondary assignee)
     if action.primary_assignee == gt["primary_assignee"]:
         r += 0.2
+    else:
+        # Partial credit: check if agent's answer matches the secondary assignee
+        routes = ROUTING_MATRIX["routes"]
+        route_info = routes.get(gt["category_id"], routes["OTHER"])
+        if action.primary_assignee == route_info.get("secondary_assignee", ""):
+            r += 0.08
     # Golden hour: 0.15
     if action.golden_hour == gt["golden_hour"]:
         r += 0.15
@@ -266,28 +276,28 @@ INVALID_ACTION_PENALTY = -0.1
 
 TASKS = {
     "classify": {
-        "description": "Classify a cyber fraud complaint into the correct fraud category",
+        "description": "Classify a cyber fraud complaint into the correct fraud category (13 categories)",
         "difficulty": "easy",
-        "max_steps": 5,
-        "num_complaints": 5,
+        "max_steps": 8,
+        "num_complaints": 8,
         "reward_fn": _reward_classify,
         "required_fields": ["category_id"],
         "phases": ["classify"],
     },
     "triage": {
-        "description": "Assess severity, urgency score, and golden hour status of a complaint",
+        "description": "Assess severity band, urgency score (0-100), and golden hour status of a complaint",
         "difficulty": "medium",
-        "max_steps": 5,
-        "num_complaints": 5,
+        "max_steps": 10,
+        "num_complaints": 10,
         "reward_fn": _reward_triage,
         "required_fields": ["severity_band", "urgency_score", "golden_hour"],
         "phases": ["triage"],
     },
     "full_pipeline": {
-        "description": "Complete triage pipeline: classify, assess severity, and route to correct authority",
+        "description": "Complete triage pipeline: classify + assess severity + route to correct law enforcement authority. Includes ambiguous and multi-category complaints.",
         "difficulty": "hard",
-        "max_steps": 5,
-        "num_complaints": 5,
+        "max_steps": 15,
+        "num_complaints": 15,
         "reward_fn": _reward_full_pipeline,
         "required_fields": ["category_id", "severity_band", "urgency_score", "primary_assignee", "golden_hour"],
         "phases": ["full_pipeline"],
@@ -484,26 +494,19 @@ class CyberTriageEnv(Environment[CyberTriageAction, CyberTriageObservation, Cybe
 
 
 # ---------------------------------------------------------------------------
-# Server entry point
+# Standalone entry point (for local testing)
 # ---------------------------------------------------------------------------
 
-def create_cybertriage_app():
-    return create_app(
-        env=CyberTriageEnv,
-        action_cls=CyberTriageAction,
-        observation_cls=CyberTriageObservation,
-        env_name="CyberTriageEnv",
+if __name__ == "__main__":
+    from openenv.core.env_server.http_server import create_app
+    import uvicorn
+
+    app = create_app(
+        CyberTriageEnv,
+        CyberTriageAction,
+        CyberTriageObservation,
+        env_name="cybertriage_env",
         max_concurrent_envs=4,
     )
-
-
-app = create_cybertriage_app()
-
-def main():
-    import uvicorn
     port = int(os.environ.get("PORT", "7860"))
     uvicorn.run(app, host="0.0.0.0", port=port)
-
-
-if __name__ == "__main__":
-    main()

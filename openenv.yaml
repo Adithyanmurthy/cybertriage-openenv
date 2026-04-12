@@ -1,42 +1,6 @@
-name: CyberTriageEnv
-description: >
-  An RL environment for training and evaluating AI agents on cyber fraud
-  complaint triage — a real-world task performed by law enforcement in India.
-  The agent must classify complaints into fraud categories, assess severity
-  and urgency, and route to the correct authority. Ground truth is derived
-  from config-driven rules based on real Indian cybercrime data.
-version: "1.0.0"
-author: "Framework Flux (Adithya N Murthy & Elwin Gonsalves)"
-tags:
-  - openenv
-  - cybersecurity
-  - triage
-  - classification
-  - routing
-  - real-world
-  - law-enforcement
-  - india
-
-entry_point: "cybertriage_env:CyberTriageEnv"
-action_model: "cybertriage_env:CyberTriageAction"
-observation_model: "cybertriage_env:CyberTriageObservation"
-state_model: "cybertriage_env:CyberTriageState"
-
-tasks:
-  - name: classify
-    difficulty: easy
-    description: "Classify a cyber fraud complaint into the correct fraud category (13 categories)"
-    max_steps: 5
-  - name: triage
-    difficulty: medium
-    description: "Assess severity band, urgency score (0-100), and golden hour status"
-    max_steps: 5
-  - name: full_pipeline
-    difficulty: hard
-    description: "Complete pipeline: classify + triage + route to correct law enforcement authority"
-    max_steps: 5
-
-server:
-  module: "cybertriage_env"
-  app: "app"
-  port: 7860
+spec_version: 1
+name: cybertriage_env
+type: space
+runtime: fastapi
+app: server.app:app
+port: 7860

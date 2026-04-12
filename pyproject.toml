@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=68.0", "wheel"]
+requires = ["setuptools>=45", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -15,16 +15,21 @@ authors = [
 ]
 dependencies = [
     "openenv-core>=0.2.0",
-    "uvicorn>=0.30.0",
+    "openenv>=0.1.13",
+    "fastapi>=0.110.0",
+    "uvicorn[standard]>=0.27.0",
     "pydantic>=2.0.0",
     "openai>=1.0.0",
+    "requests>=2.31.0",
+    "websockets",
 ]
 
 [project.scripts]
-server = "server.app:main"
+server = "cybertriage_env.server.app:main"
 
 [tool.setuptools]
-py-modules = ["cybertriage_env", "inference"]
+packages = ["cybertriage_env", "cybertriage_env.server"]
+package-dir = {"cybertriage_env" = ".", "cybertriage_env.server" = "server"}
 
 [tool.setuptools.package-data]
-"*" = ["configs/*.yaml", "configs/*.json", "data/*.json", "openenv.yaml"]
+cybertriage_env = ["**/*.yaml", "**/*.json", "**/*.md"]

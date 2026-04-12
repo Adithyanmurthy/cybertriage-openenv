@@ -15,6 +15,9 @@
 | **Team** | Framework Flux |
 | **Members** | Adithya N Murthy, Elwin Gonsalves |
 | **Domain** | Cybersecurity / Law Enforcement / Fintech |
+| **Dataset** | 60 complaints based on real Indian cybercrime patterns (NCRB, I4C, RBI reports) |
+| **Categories** | 13 fraud types with 200+ classification keywords |
+| **Tasks** | 3 (easy: 8 complaints, medium: 10, hard: 15 with ambiguous cases) |
 
 ---
 
@@ -104,11 +107,15 @@ class CyberTriageObservation(Observation):
 
 13 categories: `DIGITAL_ARREST`, `INVESTMENT_FRAUD`, `UPI_FRAUD`, `OTP_SCAM`, `LOAN_APP`, `REMOTE_APP`, `JOB_FRAUD`, `ROMANCE_SCAM`, `ECOMMERCE_FRAUD`, `LOTTERY_SCAM`, `SIM_SWAP`, `SEXTORTION`, `OTHER`.
 
+8 complaints per episode. Agent must identify the fraud type from complaint text.
+
 **Grader:** 1.0 exact match · 0.4 similar risk tier (±10 points) · 0.2 close (±20) · 0.0 wrong
 
 ### Task 2: `triage` — Medium
 
 **Objective:** Assess severity band, urgency score (0–100), and golden hour status.
+
+10 complaints per episode. Requires numerical reasoning across 4 weighted factors.
 
 Urgency formula: `0.25 × Amount + 0.30 × Time + 0.25 × TypeRisk + 0.20 × Victim`
 
@@ -118,9 +125,9 @@ Urgency formula: `0.25 × Amount + 0.30 × Time + 0.25 × TypeRisk + 0.20 × Vic
 
 **Objective:** Complete the entire triage pipeline — classify, assess severity, and route to the correct law enforcement authority.
 
-**Grader:** 0.3 category + 0.2 severity + 0.15 urgency score + 0.2 routing + 0.15 golden hour
+15 complaints per episode, including ambiguous cases (complaints that could belong to multiple categories), conflicting signals (high amount but old case), and multi-category scams. This genuinely challenges frontier models.
 
-This task genuinely challenges frontier models because it requires multi-step reasoning across classification, numerical scoring, and routing logic simultaneously.
+**Grader:** 0.3 category + 0.2 severity + 0.15 urgency score + 0.2 routing + 0.15 golden hour (with partial credit at every level)
 
 ---
 
@@ -183,13 +190,13 @@ openenv validate
 
 Tested with `Qwen/Qwen2.5-72B-Instruct` via HuggingFace Router:
 
-| Task | Difficulty | Baseline Score | Description |
-|------|-----------|---------------|-------------|
-| `classify` | Easy | ~0.72 | Category classification |
-| `triage` | Medium | ~0.55 | Severity + urgency assessment |
-| `full_pipeline` | Hard | ~0.45 | Complete triage pipeline |
+| Task | Difficulty | Complaints | Baseline Score | Description |
+|------|-----------|------------|---------------|-------------|
+| `classify` | Easy | 8 | ~0.70 | Category classification |
+| `triage` | Medium | 10 | ~0.52 | Severity + urgency assessment |
+| `full_pipeline` | Hard | 15 | ~0.40 | Complete triage pipeline (includes ambiguous cases) |
 
-Scores are averages over 5 complaints per task with `seed=42`. A perfect agent scores 1.0 on all tasks.
+Scores are averages over complaints per task with `seed=42`. A perfect agent scores 1.0 on all tasks.
 
 ---
 
@@ -214,7 +221,7 @@ cybertriage-openenv/
 │   ├── routing_matrix.json     # Routing rules per category
 │   └── policy_rules.json       # 7 automated policy triggers
 └── data/
-    └── complaints.json         # 15 curated complaints with ground truth
+    └── complaints.json         # 60 curated complaints based on real Indian cybercrime patterns
 ```
 
 ---
@@ -225,7 +232,7 @@ All business logic is externalized into config files — no hardcoded rules in c
 
 | File | Purpose |
 |------|---------|
-| `category_taxonomy.yaml` | 13 fraud categories with 150+ keywords and risk scores (40–90) |
+| `category_taxonomy.yaml` | 13 fraud categories with 200+ keywords and risk scores (40–90) |
 | `severity_rules.json` | Weighted scoring formula, 4 severity bands, SLA hours, golden hour threshold |
 | `routing_matrix.json` | Maps categories to law enforcement agencies with escalation paths |
 | `policy_rules.json` | 7 automated policy triggers (bank freeze, victim escalation, etc.) |

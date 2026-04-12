@@ -1,31 +1,22 @@
 FROM python:3.11-slim
 
-LABEL maintainer="Framework Flux (Adithya N Murthy & Elwin Gonsalves)"
-LABEL description="CyberTriage AI — OpenEnv Environment for Cyber Fraud Complaint Triage"
-
-# Create non-root user
-RUN useradd --create-home --shell /bin/bash appuser
+ENV PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONUNBUFFERED=1 \
+    PYTHONPATH=/app
 
 WORKDIR /app
 
 # Install dependencies
 COPY requirements.txt .
-RUN pip install --no-cache-dir -r requirements.txt
+RUN pip install --no-cache-dir --upgrade pip && \
+    pip install --no-cache-dir -r requirements.txt
 
-# Copy application
-COPY cybertriage_env.py .
-COPY inference.py .
-COPY openenv.yaml .
-COPY README.md .
-COPY configs/ ./configs/
-COPY data/ ./data/
-
-RUN chown -R appuser:appuser /app
-USER appuser
+# Copy application code
+COPY . .
 
 EXPOSE 7860
 
-ENV PORT=7860
-ENV ENABLE_WEB_INTERFACE=false
+HEALTHCHECK --interval=30s --timeout=30s --start-period=5s --retries=3 \
+    CMD python -c "import requests; requests.get('http://localhost:7860/health')" || exit 1
 
-CMD ["python", "cybertriage_env.py"]
+CMD ["uvicorn", "server.app:app", "--host", "0.0.0.0", "--port", "7860"]

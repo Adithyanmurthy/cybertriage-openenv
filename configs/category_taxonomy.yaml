@@ -1,5 +1,6 @@
 # CyberTriage AI - Fraud Category Taxonomy
 # Keywords are used for deterministic classification
+# Based on real patterns from NCRB, I4C, RBI, and cybercrime.gov.in reports
 
 categories:
   - id: DIGITAL_ARREST
@@ -20,6 +21,24 @@ categories:
       - arrest warrant
       - court order
       - legal action
+      - trai
+      - disconnected
+      - illegal activities
+      - hawala
+      - drug possession
+      - detained
+      - bail
+      - fir number
+      - escrow account
+      - rbi account
+      - safe account
+      - cyber crime department
+      - frozen due to
+      - terrorism
+      - supreme court
+      - parcel with drugs
+      - fake fir
+      - landline
     risk_score: 90
 
   - id: INVESTMENT_FRAUD
@@ -39,6 +58,22 @@ categories:
       - ponzi
       - mlm
       - task earning
+      - cryptocurrency
+      - crypto exchange
+      - ipo allocation
+      - telegram group
+      - stock tips
+      - real estate scheme
+      - 3x returns
+      - government bond
+      - airdrop
+      - defi platform
+      - metamask
+      - wallet drained
+      - pig butchering
+      - cannot withdraw
+      - tax payment first
+      - withdrawal tax
     risk_score: 85
 
   - id: UPI_FRAUD
@@ -55,6 +90,12 @@ categories:
       - wrong transfer
       - refund scam
       - cashback
+      - olx
+      - facebook marketplace
+      - qr code for refund
+      - scanned the qr
+      - upi id
+      - pending cashback
     risk_score: 70
 
   - id: OTP_SCAM
@@ -71,6 +112,23 @@ categories:
       - bank login
       - kyc update
       - account blocked
+      - electricity bill
+      - bill overdue
+      - connection will be
+      - debit card details
+      - re-delivery
+      - courier package
+      - update my address
+      - entered my
+      - banking details
+      - credit card department
+      - card has been compromised
+      - verify my identity
+      - fake banking app
+      - login credentials
+      - spoofed email
+      - ceo email
+      - business email
     risk_score: 75
 
   - id: LOAN_APP
@@ -85,6 +143,19 @@ categories:
       - threatening
       - high interest
       - illegal recovery
+      - rupeeclickcashbean
+      - loanpe
+      - instamoney
+      - quickrupee
+      - rupeefast
+      - easyloan
+      - chinese loan
+      - 1000% interest
+      - fake police complaint
+      - calling my family
+      - calling my hr
+      - accessed my gallery
+      - accessed my phone
     risk_score: 80
 
   - id: REMOTE_APP
@@ -99,6 +170,15 @@ categories:
       - tech support
       - customer care
       - helpline scam
+      - quicksupport
+      - virus
+      - computer infected
+      - microsoft support
+      - fake virus
+      - keylogger
+      - screen sharing app
+      - security audit
+      - install a screen
     risk_score: 85
 
   - id: JOB_FRAUD
@@ -113,6 +193,16 @@ categories:
       - placement fee
       - fake interview
       - task job
+      - offer letter
+      - security deposit
+      - background verification
+      - fake company
+      - reviewing products
+      - buy products first
+      - commission on profits
+      - tcs
+      - infosys
+      - wipro
     risk_score: 65
 
   - id: ROMANCE_SCAM
@@ -127,6 +217,16 @@ categories:
       - gift stuck
       - customs duty
       - parcel scam
+      - nri
+      - us army doctor
+      - gold bars
+      - anti-terrorism certificate
+      - rbi approval
+      - bumble
+      - hinge
+      - dating app
+      - met on facebook
+      - chatting for months
     risk_score: 70
 
   - id: ECOMMERCE_FRAUD
@@ -138,9 +238,20 @@ categories:
       - wrong product
       - no delivery
       - olx
-      - facebook marketplace
       - instagram seller
       - cod fraud
+      - fake website
+      - holiday package
+      - travel agency
+      - fake booking
+      - whatsapp pharmacy
+      - ordered medicines
+      - fake tracking
+      - cheap imitation
+      - website taken down
+      - fake charity
+      - pm relief fund
+      - donation
     risk_score: 55
 
   - id: LOTTERY_SCAM
@@ -154,6 +265,12 @@ categories:
       - processing fee
       - tax payment
       - claim prize
+      - free iphone
+      - anniversary
+      - uk national lottery
+      - international transfer fee
+      - won a lucky draw
+      - flipkart giving
     risk_score: 60
 
   - id: SIM_SWAP
@@ -166,6 +283,13 @@ categories:
       - mobile number
       - otp not received
       - network issue
+      - sim stopped working
+      - ported my number
+      - fake id
+      - no network
+      - phone had no network
+      - password changes
+      - multiple missed calls
     risk_score: 85
 
   - id: SEXTORTION
@@ -177,8 +301,18 @@ categories:
       - morphed
       - viral
       - social media
-      - threatening
       - intimate
+      - undressing
+      - recorded my
+      - upload the video
+      - youtube
+      - fake instagram profile
+      - intimate images
+      - fake profiles
+      - school photos
+      - demanding money
+      - hacked my instagram
+      - pretending to be me
     risk_score: 80
 
   - id: OTHER
